@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIF-PALEIS.biz ★ MEGA DEAL ★ 99,98% KORTING!!!</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+    background: repeating-linear-gradient(45deg, #ff0 0 30px, #f0f 30px 60px);
+    color: #000;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 12px; }
+  .marquee {
+    background: #f00; color: #ff0; font-weight: bold; overflow: hidden;
+    white-space: nowrap; padding: 6px 0; border: 4px dashed #0f0;
+  }
+  .marquee span { display: inline-block; padding-left: 100%; animation: scroll 12s linear infinite; }
+  @keyframes scroll { to { transform: translateX(-100%); } }
+  .box {
+    background: #fff; border: 6px ridge #00f; margin: 14px 0; padding: 16px;
+    box-shadow: 8px 8px 0 #000;
+  }
+  h1 {
+    font-size: 34px; text-align: center; margin: 6px 0;
+    color: #f00; text-shadow: 3px 3px 0 #0ff, 6px 6px 0 #00f;
+    animation: wobble 0.6s ease-in-out infinite alternate;
+  }
+  @keyframes wobble { from { transform: rotate(-2deg) scale(1); } to { transform: rotate(2deg) scale(1.05); } }
+  .blink { animation: blink 0.5s steps(1) infinite; }
+  @keyframes blink { 50% { visibility: hidden; } }
+  .price { text-align: center; font-size: 22px; }
+  .price s { color: #888; }
+  .price b { font-size: 56px; color: #0a0; display: block; text-shadow: 2px 2px 0 #ff0; }
+  .gif {
+    width: 160px; height: 160px; margin: 10px auto; border: 5px dotted #f0f;
+    display: flex; align-items: center; justify-content: center; font-size: 90px;
+    animation: spin 2s linear infinite; background: #0ff;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .btn {
+    display: block; width: 100%; padding: 18px; font: inherit; font-size: 26px; font-weight: bold;
+    color: #fff; background: linear-gradient(#0f0, #070); border: 5px outset #0f0; cursor: pointer;
+    animation: pulse 0.8s infinite;
+  }
+  @keyframes pulse { 50% { transform: scale(1.04); background: linear-gradient(#f00, #700); } }
+  .timer { text-align: center; font-size: 20px; color: #f00; font-weight: bold; }
+  .small { font-size: 9px; color: #999; line-height: 1.2; }
+  .reviews p { margin: 6px 0; font-size: 15px; }
+  .badge {
+    display: inline-block; background: #000; color: #0f0; padding: 4px 8px; margin: 3px;
+    font-size: 12px; transform: rotate(-3deg);
+  }
+  .live { position: fixed; bottom: 10px; left: 10px; right: 10px; max-width: 400px;
+    background: #ff0; border: 3px solid #f00; padding: 8px; font-size: 14px; display: none; z-index: 5; }
+  .hidden { display: none; }
+  .progress { height: 30px; border: 3px inset #999; background: #eee; margin: 14px 0; }
+  .progress div { height: 100%; width: 0; background: repeating-linear-gradient(90deg, #0f0 0 10px, #0a0 10px 20px); transition: width 0.3s; }
+  .status { text-align: center; font-size: 18px; min-height: 50px; }
+  .receipt { font-family: "Courier New", monospace; text-align: center; font-size: 18px; }
+  .receipt .big { font-size: 44px; color: #f00; font-weight: bold; }
+  .poem {
+    background: #fffaf0; border: 6px double #b30000; padding: 20px;
+    font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.6;
+    box-shadow: 8px 8px 0 #000; margin: 14px 0;
+  }
+  .poem h2 { color: #b30000; text-align: center; margin-top: 0; }
+  .poem p { margin: 0 0 16px; }
+  .poem .sig { text-align: right; font-style: italic; }
+</style>
+</head>
+<body>
+<div class="marquee"><span>🔥🔥 LAATSTE KANS!!! 🔥 ALLEEN VANDAAG!!! 🔥 1.000.000e BEZOEKER WINT GRATIS NIKS 🔥 100% BETROUWBAAR 🔥 GEEN OPLICHTING (ECHT NIET) 🔥🔥</span></div>
+
+<div class="wrap">
+
+  <!-- STAP 1: de "winkel" -->
+  <div id="shop">
+    <div class="box">
+      <h1>GIF-PALEIS.biz</h1>
+      <p style="text-align:center" class="blink"><b>⚠️ U BENT DE 1.000.000e BEZOEKER!!! ⚠️</b></p>
+      <div class="gif">🐱</div>
+      <p style="text-align:center"><b>EXCLUSIEVE DANSENDE KAT GIF</b><br>(draait rondjes!!! ultra HD 12x12 pixels)</p>
+      <div class="price">van <s>€ 4.999,99</s> voor slechts
+        <b>€ 0,01*</b>
+      </div>
+      <p class="timer">Aanbieding verloopt over <span id="t">04:59</span>!!!</p>
+      <button class="btn" id="buy">✅ KOOP NU!!! ✅</button>
+      <p style="text-align:center;margin-top:8px">
+        <span class="badge">VEILIG BETALEN 100%</span>
+        <span class="badge">GECERTIFICEERD DOOR ONSZELF</span>
+        <span class="badge">SSL (Super Slim Lettertype)</span>
+      </p>
+      <p class="small">* Exclusief transactiekosten (€ 9,99), GIF-verzekering (€ 14,99), animatietoeslag (€ 12,50), pixelbelasting (€ 7,52), weekendtarief (€ 3,99) en administratiekosten (€ 1,00). Totaal € 50,00. Niet goed? Jammer dan. Door naar deze pagina te kijken gaat u akkoord met alles.</p>
+    </div>
+
+    <div class="box reviews">
+      <b>⭐⭐⭐⭐⭐ ECHTE REVIEWS VAN ECHTE MENSEN</b>
+      <p>"Heel betrouwbaar, ik ben de eigenaar" <i>Henk, eigenaar GIF-Paleis</i></p>
+      <p>"Mijn kat danst nu ook. Of dat door de GIF komt weet ik niet." <i>Ans, 74</i></p>
+      <p>"Ik dacht dat ik 1 cent betaalde. Leuk verrast!!!" <i>Anoniem</i></p>
+      <p>"Wij komen uit Spanje en vinden het prima" <i>Twee heren met een boot</i></p>
+    </div>
+  </div>
+
+  <!-- STAP 2: "betaling" -->
+  <div id="pay" class="hidden">
+    <div class="box">
+      <h1 style="font-size:26px">BETALING WORDT VERWERKT</h1>
+      <div class="progress"><div id="bar"></div></div>
+      <div class="status" id="status">Even geduld...</div>
+    </div>
+  </div>
+
+  <!-- STAP 3: "bon" -->
+  <div id="receipt" class="hidden">
+    <div class="box receipt">
+      <p>✅ BETALING GESLAAGD ✅</p>
+      <p>Afgeschreven:</p>
+      <p class="big">€ 50,00</p>
+      <p>Product: 1x dansende kat (12x12 px)</p>
+      <p style="font-size:14px">Bedankt voor uw vertrouwen.<br>Wij gaan er een mooie vakantie van maken.</p>
+      <button class="btn" id="reveal" style="font-size:20px;animation:none;background:#b30000;border-color:#b30000">Wacht even... wat?! 😱</button>
+    </div>
+  </div>
+
+  <!-- STAP 4: het gedicht -->
+  <div id="poem" class="hidden">
+    <div class="box" style="text-align:center">
+      <b style="font-size:22px">Rustig maar. Er is niks afgeschreven. 🎅</b><br>
+      Deze keer niet tenminste. Sinterklaas heeft je wel iets te vertellen.
+    </div>
+    <div class="poem">
+      <h2>🎁 Voor <span id="naam">Sami</span> 🎁</h2>
+      <p>De Sint is al weg, dit gedicht kwam te laat,<br>
+      besteld bij een webshop, je weet hoe dat gaat.</p>
+
+      <p>Een GIF voor één cent, je klikte op kopen,<br>
+      en vijftig euro is ervandoor gelopen.</p>
+
+      <p>Erg of mnu? Yusu, dit is kaolo erg,<br>
+      want vijftig euro voor een GIF is een berg.</p>
+
+      <p>Geen cadeau dit jaar, want dat heb je al, bro:<br>
+      een kat die rondjes draait. Voor vijftig euro.</p>
+
+      <p>Dus huss, huss, huss, verdien het maar terug,<br>
+      vakken vullen bij de Dirk, en een beetje vlug.</p>
+
+      <p>Of ga je de droom van je broer achterna?<br>
+      Een enkelband om, en een taakstraf erna.</p>
+
+      <p class="sig">Sint &amp; Piet<br>(geen klantenservice, wel goede raad)</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="live" id="live"></div>
+
+<script>
+  // Naam van de ontvanger: pas hier aan
+  var NAAM = "Sami";
+  document.getElementById("naam").textContent = NAAM;
+
+  // Nep countdown die steeds opnieuw begint
+  var secs = 299;
+  setInterval(function () {
+    secs = secs <= 0 ? 299 : secs - 1;
+    var m = Math.floor(secs / 60), s = secs % 60;
+    document.getElementById("t").textContent = "0" + m + ":" + (s < 10 ? "0" : "") + s;
+  }, 1000);
+
+  // Nep "live" meldingen
+  var meldingen = [
+    "🛒 Kevin uit Lutjebroek kocht zojuist 3 GIF's!",
+    "🛒 Iemand uit Spanje kocht net een dansende kat!",
+    "🔥 Nog maar 2 GIF's op voorraad!!!",
+    "👀 487 mensen bekijken deze GIF nu!",
+    "🛒 Oma Truus kocht er 12. Voor de kleinkinderen."
+  ];
+  var live = document.getElementById("live"), i = 0;
+  setInterval(function () {
+    if (!document.getElementById("shop").classList.contains("hidden")) {
+      live.textContent = meldingen[i++ % meldingen.length];
+      live.style.display = "block";
+      setTimeout(function () { live.style.display = "none"; }, 2500);
+    }
+  }, 4000);
+
+  function show(id) {
+    ["shop", "pay", "receipt", "poem"].forEach(function (x) {
+      document.getElementById(x).classList.toggle("hidden", x !== id);
+    });
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById("buy").addEventListener("click", function () {
+    show("pay");
+    live.style.display = "none";
+    var stappen = [
+      [10, "Verbinden met de bank van Henk..."],
+      [25, "1 cent wordt afgeschreven..."],
+      [40, "Transactiekosten worden toegevoegd..."],
+      [55, "Pixelbelasting wordt berekend..."],
+      [70, "Animatietoeslag... (de kat draait, dat kost extra)"],
+      [85, "Vakantie wordt geboekt..."],
+      [100, "Klaar!"]
+    ];
+    var bar = document.getElementById("bar"), st = document.getElementById("status"), k = 0;
+    var iv = setInterval(function () {
+      bar.style.width = stappen[k][0] + "%";
+      st.textContent = stappen[k][1];
+      k++;
+      if (k === stappen.length) { clearInterval(iv); setTimeout(function () { show("receipt"); }, 900); }
+    }, 1100);
+  });
+
+  document.getElementById("reveal").addEventListener("click", function () { show("poem"); });
+</script>
+</body>
+</html>
